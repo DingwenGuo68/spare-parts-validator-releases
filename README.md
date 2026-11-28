@@ -2,18 +2,17 @@
 
 这里只发布 Windows 安装包和版本信息，源代码不公开。软件启动后会读取本仓库的 `latest.json`，发现新版本时在界面顶部提示下载。
 
-## 当前版本 v0.8.9
+## 当前版本 v0.8.10
 
-- 安装包：[SparePartsValidator-Setup-0.8.9-UI-20261128-R7-x64.exe](https://github.com/DingwenGuo68/spare-parts-validator-releases/raw/main/releases/SparePartsValidator-Setup-0.8.9-UI-20261128-R7-x64.exe)
-- 构建标签：0.8.9-UI-20261128-R7
-- SHA-256：`e1a6ea4aac97537f20a600f3063a5a6151dfe9b0cdb12b9426f8fdc74b174ba7`
+- 安装包：[SparePartsValidator-Setup-0.8.10-UI-20261129-R1-x64.exe](https://github.com/DingwenGuo68/spare-parts-validator-releases/raw/main/releases/SparePartsValidator-Setup-0.8.10-UI-20261129-R1-x64.exe)
+- 构建标签：0.8.10-UI-20261129-R1
+- SHA-256：`29f987e0daa09c4d2dd312c144f71f90af3447817c6e7cb0652d18c054c19090`
 - 发布时间：2026-11-28
 
 ### 更新说明
 
-- 数据源页重新布局：RPMS 与 Docs 两张卡片，状态、操作和明细更清楚
-- 新增自动检查更新：有新版本时顶部提示下载
-- 备件和机器人库存可按所选仓库统计（欧分 3790 / 国内 2660）
+- 连接桥、RPMS、Docs 读取页改为隐藏运行，不再出现 404 页面和连接桥窗口
+- 需要登录时才弹出登录窗口，登录完成后自动关闭
 
 ## 安装
 
