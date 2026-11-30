@@ -1,13 +1,14 @@
 {
-  "version": "0.9.0",
-  "label": "0.9.0-UI-20261130-R1",
-  "publishedAt": "2026-11-30T09:58:50.017Z",
+  "version": "0.9.1",
+  "label": "0.9.1-UI-20261130-R2",
+  "publishedAt": "2026-11-30T10:12:57.920Z",
   "notes": [
-    "新增中英文界面切换：顶栏 Language 选择中文或 English",
-    "英文模式下导出的 Excel 列名、工作表名和文件名也是英文"
+    "英文界面补齐真实 RPMS 区域名、备件分类和拼接文字（如重置按钮）",
+    "修复英文模式下物料详情和表头的文字重叠",
+    "英文模式下可在数据状态面板复制未翻译文字"
   ],
-  "installer": "SparePartsValidator-Setup-0.9.0-UI-20261130-R1-x64.exe",
-  "sha256": "e8c61e690f1ee13f676b26ea7533de785fbe7f747180f9a9031b2644f36a7a5d",
-  "downloadUrl": "https://github.com/DingwenGuo68/spare-parts-validator-releases/raw/main/releases/SparePartsValidator-Setup-0.9.0-UI-20261130-R1-x64.exe",
+  "installer": "SparePartsValidator-Setup-0.9.1-UI-20261130-R2-x64.exe",
+  "sha256": "bdfb5122e6395dc5483c59e6913754904bded573e9246c32c9ce7f7224d31084",
+  "downloadUrl": "https://github.com/DingwenGuo68/spare-parts-validator-releases/raw/main/releases/SparePartsValidator-Setup-0.9.1-UI-20261130-R2-x64.exe",
   "page": "https://github.com/DingwenGuo68/spare-parts-validator-releases"
 }
